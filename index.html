@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>แนะนำตัว</title>
+    <style>
+        /* หัวข้อใหญ่ */
+        h1 {
+            color: red; /* สีเริ่มต้น */
+            font-weight: bold;
+            font-size: 36px;
+        }
+        /* ข้อมูลแต่ละหัวข้อ */
+        .info {
+            color: black; /* สีเริ่มต้น เป็นสีดำ สามารถเปลี่ยนสีได้ */
+            font-size: 24px; /* ขนาดรองจากหัวข้อใหญ่ */
+            margin: 5px 0;
+        }
+        .color-picker {
+            margin-left: 10px; /* เว้นช่องว่างระหว่างข้อความกับตัวเลือกสี */
+        }
+    </style>
+</head>
+<body>
+    <h1>แนะนำตัว</h1>
+
+    <p class="info" id="name">ชื่อ: อันอัน
+        <input type="color" class="color-picker" onchange="changeColor('name', this.value)">
+        <!-- สามารถเปลี่ยนสีตรง"color"ได้ -->
+    </p>
+    <p class="info" id="age">อายุ: 18 ปี
+        <input type="color" class="color-picker" onchange="changeColor('age', this.value)">
+        <!-- สามารถเปลี่ยนสีตรง"color"ได้ -->
+    </p>
+    <p class="info" id="school">โรงเรียน: โรงเรียนศึกษนารีวิทยา
+        <input type="color" class="color-picker" onchange="changeColor('school', this.value)">
+        <!-- สามารถเปลี่ยนสีตรง"color"ได้ -->
+    </p>
+    <p class="info" id="favorite-color">สีที่ชอบ: ม่วง
+        <input type="color" class="color-picker" onchange="changeColor('favorite-color', this.value)">
+        <!-- สามารถเปลี่ยนสีตรง"color"ได้ -->
+    </p>
+    <p class="info" id="hobby">งานอดิเรก: วาดรูป, ฟังเพลง
+        <input type="color" class="color-picker" onchange="changeColor('hobby', this.value)">
+        <!-- สามารถเปลี่ยนสีตรง"color"ได้ -->
+    </p>
+    <p class="info" id="likes">สิ่งที่ชอบ: ชานมไข่มุก, นอน
+        <input type="color" class="color-picker" onchange="changeColor('likes', this.value)">
+        <!-- สามารถเปลี่ยนสีตรง"color"ได้ -->
+    </p>
+    <p class="info" id="dislikes">สิ่งที่ไม่ชอบ: ตอนเช้า, อาการร้อน
+        <input type="color" class="color-picker" onchange="changeColor('dislikes', this.value)">
+        <!-- สามารถเปลี่ยนสีตรง"color"ได้ -->
+    </p>
+
+    <script>
+        // ฟังก์ชันเปลี่ยนสีของหัวข้อแต่ละอัน
+        function changeColor(id, color) {
+            document.getElementById(id).style.color = color;
+        }
+    </script>
+</body>
+</html>
+
